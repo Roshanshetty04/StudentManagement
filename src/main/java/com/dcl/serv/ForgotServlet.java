@@ -32,7 +32,7 @@ public class ForgotServlet extends HttpServlet {
 		Student s = dao.getStudent(email, Long.parseLong(phno));
 
 		if (s == null) {
-			Json.send(resp, 404, Json.error("No account matches that email and phone number."));
+			Json.send(resp, 404, Json.error("No account matches that email and phone numbers."));
 		} else {
 			Json.send(resp, 200, "{\"ok\":true,\"password\":" + Json.q(s.getPassword()) + "}");
 		}
