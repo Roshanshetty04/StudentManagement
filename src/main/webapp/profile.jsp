@@ -1,3 +1,5 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,12 +11,12 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="profile">
+<body data-page="profile" method="get">
 
   <header class="topbar">
     <span class="brand">Student Management</span>
     <nav>
-      <a id="admin-link" href="admin.html" hidden>Admin page</a>
+      <a id="admin-link" href="admin.jsp" hidden>Admin page</a>
       <button type="button" class="linklike" id="logout">Log out</button>
     </nav>
   </header>
@@ -38,7 +40,7 @@
       </article>
 
       <h2 class="sub">Update details</h2>
-      <form id="update-form" novalidate>
+      <form id="update-form" novalidate method="post">
         <label for="sname">Name</label>
         <input id="sname" name="sname" type="text" required>
 

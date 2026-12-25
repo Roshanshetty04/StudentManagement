@@ -1,3 +1,5 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="forgot">
+<body data-page="forgot" method="post">
 
   <header class="topbar"><span class="brand">Student Management</span></header>
 
@@ -27,7 +29,7 @@
 
         <div class="button-row">
           <button type="submit" class="btn">Find my password</button>
-          <a href="index.html" class="btn btn-outline">Back to log in</a>
+          <a href="index.jsp" class="btn btn-outline">Back to log in</a>
         </div>
 
         <p id="msg" class="msg" role="alert"></p>

@@ -54,7 +54,7 @@ function isPhone(v) {
 async function requireLogin() {
   const r = await api("profile");
   if (!r.ok) {
-    window.location.replace("index.html");
+    window.location.replace("index.jsp");
     return null;
   }
   return r.student;
@@ -62,7 +62,7 @@ async function requireLogin() {
 
 async function logout() {
   await api("logout", {});
-  window.location.href = "index.html";
+  window.location.href = "index.jsp";
 }
 
 /* ---------- pages ---------- */
@@ -72,7 +72,7 @@ const pages = {
     // already logged in? go to the right page
     const r = await api("profile");
     if (r.ok) {
-      window.location.replace(r.student.sid === ADMIN_SID ? "admin.html" : "profile.html");
+      window.location.replace(r.student.sid === ADMIN_SID ? "admin.jsp" : "profile.jsp");
       return;
     }
 
@@ -91,7 +91,7 @@ const pages = {
         return;
       }
       // admin (sid 1) gets the special page
-      window.location.href = res.admin ? "admin.html" : "profile.html";
+      window.location.href = res.admin ? "admin.jsp" : "profile.jsp";
     });
   },
 
@@ -124,7 +124,7 @@ const pages = {
       const res = await api("signup", data);
       if (res.ok) {
         showMsg("Signup successful. Taking you to the login page...", "ok");
-        setTimeout(() => { window.location.href = "index.html"; }, 1200);
+        setTimeout(() => { window.location.href = "index.jsp"; }, 1200);
       } else {
         showMsg(res.message, "error");
       }
@@ -200,7 +200,7 @@ const pages = {
     $("delete-yes").addEventListener("click", async () => {
       const res = await api("delete", {});
       if (res.ok) {
-        window.location.href = "index.html";
+        window.location.href = "index.jsp";
       } else {
         showMsg(res.message, "error");
       }
@@ -212,7 +212,7 @@ const pages = {
     if (!s) return;
     // only sid 1 may open this page
     if (s.sid !== ADMIN_SID) {
-      window.location.replace("profile.html");
+      window.location.replace("profile.jsp");
       return;
     }
 

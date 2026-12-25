@@ -47,11 +47,11 @@ StudentManagement/
     │       ├── StudentsServlet.java         # GET /students, POST /students (admin only)
     │       └── LogoutServlet.java           # POST /logout
     └── webapp/
-        ├── index.html                       # login page (first page)
-        ├── signup.html
-        ├── forgot.html
-        ├── profile.html
-        ├── admin.html
+        ├── index.jsp                       # login page (first page)
+        ├── signup.jsp
+        ├── forgot.jsp
+        ├── profile.jsp
+        ├── admin.jsp
         ├── style.css
         ├── app.js                           # calls the servlets and handles redirects
         └── WEB-INF/
@@ -97,7 +97,7 @@ All endpoints return JSON, for example `{"ok": true}` or `{"ok": false, "message
 3. Open `src/main/java/com/dcl/connect/Connect.java` and set the database URL, username and password for your machine.
 4. Make sure the MySQL Connector/J jar is in `src/main/webapp/WEB-INF/lib`. Tomcat only sees jars in that folder.
 5. In Eclipse, import the project as a Dynamic Web Project and add it to a Tomcat 10.1 server (Servers tab, then Add and Remove). Clean the server and start it.
-6. Open `http://localhost:8080/StudentManagement/index.html`.
+6. Open `http://localhost:8080/StudentManagement/index.jsp`.
 
 ## How to Use
 

@@ -1,3 +1,5 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="signup">
+<body data-page="signup" method="post">
 
   <header class="topbar"><span class="brand">Student Management</span></header>
 
@@ -17,7 +19,7 @@
     <div class="card wide">
       <h1>Sign up</h1>
 
-      <form id="signup-form" novalidate>
+      <form id="signup-form" novalidate method="post">
         <div class="row">
           <div>
             <label for="sname">Name</label>
@@ -56,7 +58,7 @@
 
         <div class="button-row">
           <button type="submit" class="btn">Sign up</button>
-          <a href="index.html" class="btn btn-outline">Back to log in</a>
+          <a href="index.jsp" class="btn btn-outline">Back to log in</a>
         </div>
 
         <p id="msg" class="msg" role="alert"></p>

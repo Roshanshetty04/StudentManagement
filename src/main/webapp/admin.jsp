@@ -1,3 +1,5 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,12 +11,12 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-page="admin">
+<body data-page="admin" method="post">
 
   <header class="topbar">
     <span class="brand">Student Management</span>
     <nav>
-      <a href="profile.html">My profile</a>
+      <a href="profile.jsp">My profile</a>
       <button type="button" class="linklike" id="logout">Log out</button>
     </nav>
   </header>
@@ -49,3 +51,4 @@
   <script src="app.js"></script>
 </body>
 </html>
+    
